@@ -1,4 +1,4 @@
-# Furycube Keyboard udev Rules
+# FURYCUBE Keyboard udev Rules
 
 ![](https://driver.furycube.com/images/start_bk_dark.svg)
 
@@ -6,10 +6,10 @@ This is the udev rules that can be installed in order to configure the keyboard 
 
 ## Supported Keyboards
 
-- Furycube M30HE
-- Furycube M68HE
+- FURYCUBE M30HE
+- FURYCUBE M68HE
 
-Vendor ID and Product ID used in this script is generated from Furycube's driver page source code
+Vendor ID and Product ID used in this script is generated from FURYCUBE's driver page source code
 
 ## Installation
 
